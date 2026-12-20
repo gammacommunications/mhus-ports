@@ -9,7 +9,7 @@
 		<artifactId>mhus-ports</artifactId>
 	</parent>
 	<properties>
-		<grpc.version>1.29.0</grpc.version>
+		<grpc.version>1.83.0</grpc.version>
 	</properties>
 	<licenses>
 		<license>
