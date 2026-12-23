@@ -16,7 +16,7 @@
         <bundle.plugin.version>2.5.3</bundle.plugin.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-  	<bonita.engine.version>7.2.2</bonita.engine.version>
+  	<bonita.engine.version>11.1.6</bonita.engine.version>
 		
   </properties>
     
